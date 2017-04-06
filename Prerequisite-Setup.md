@@ -21,7 +21,7 @@ If you have previously installed Angular CLI then you will want to remove those 
 ### With Yarn
 ```
 yarn global remove angular-cli
-yarn global remove @angular-cli
+yarn global remove @angular/cli
 yarn cache clean
 ```
 
