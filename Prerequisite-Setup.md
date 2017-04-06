@@ -43,5 +43,16 @@ yarn global install @angular/cli@latest
 npm install -g @angular/cli@latest
 ```
 
+## Validating your install
+The easiest way to validate that everything is installed correctly is to give it a try. Open up a terminal and cd into a starting directory of your choosing. The following commands will create a new Angular project in a a new directory named `my-app`.
+
+```
+ng new my-app
+cd my-app
+ng serve --open
+```
+
+You should now be able to open a browser and browse to `http://localhost:4200/`. Congratulations, you're ready to go!
+
 ## Additional Notes
 The workshop project is a moving target as we're updating some components for the latest release of Angular and will also do so for any releases between now and then so that everything represents the latest stable product. 
