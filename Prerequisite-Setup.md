@@ -1,4 +1,4 @@
-We'll with with the Angular recommendations for prerequisites. We recommend that everyone start using yarn to install node dependencies but NPM will work as well. If you're curious as to why we recommend Yarn, then check out (Yarn: A new package manager for JavaScript)[https://code.facebook.com/posts/1840075619545360].
+We'll be using the the Angular recommendations for prerequisites. We recommend that everyone use yarn to install node dependencies but NPM will work as well. If you're curious as to why we recommend Yarn, then check out [Yarn: A new package manager for JavaScript](https://code.facebook.com/posts/1840075619545360). We also recommend managing installed node versions via [NVM](https://github.com/creationix/nvm) as it provides the flexibility to switch between multiple installed versions of node. 
 
 The packages and their respective versions are included below: 
   * node: >= 6.9
@@ -6,6 +6,13 @@ The packages and their respective versions are included below:
   * yarn: >= 0.21
 
 We are also leveraging the Angular CLI project for build management. Angular CLI provides a framework for development, test, build management, and also scaffolding.
+
+## Checking installed versions
+```
+node --version
+npm --version
+yarn --version
+```
 
 ## Installing Angular CLI globally
 ### Remove existing installs
