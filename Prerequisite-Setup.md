@@ -27,7 +27,7 @@ yarn cache clean
 
 ### With NPM
 ```
-npm uninstall -g angular/cli
+npm uninstall -g angular-cli
 npm uninstall -g @angular/cli
 npm cache clean
 ```
