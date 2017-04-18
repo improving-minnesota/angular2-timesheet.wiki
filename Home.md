@@ -1,1 +1,1 @@
-Welcome to the angular2-timesheet wiki!
+[Common Issues and Solutions](wiki/Common-Issues-AND-How-to-Solve-Them)
