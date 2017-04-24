@@ -35,7 +35,7 @@ npm cache clean
 ### Installing Angular CLI
 ### With Yarn
 ```
-yarn global install @angular/cli@latest
+yarn global add @angular/cli@latest
 ```
 
 ### With NPM
